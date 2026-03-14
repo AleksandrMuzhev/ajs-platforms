@@ -7,7 +7,6 @@ module.exports = {
     filename: 'index.js',
     library: 'ajs',
     libraryTarget: 'umd',
-    libraryExport: 'default',
     globalObject: 'this',
   },
   module: {
@@ -21,4 +20,5 @@ module.exports = {
       },
     ],
   },
+  mode: 'production'
 };
